@@ -1,7 +1,8 @@
-from main import Comptebancaire
+from main import Comptebancaire, CompteEpargne
 
 # Exemple
-c1 = Comptebancaire('Mel', 380)
+c1 = CompteEpargne('Mel', 800)
 
-c1.depot(120)
+c1.depot(200)
+c1.capitalisation(12)
 c1.afficher()
